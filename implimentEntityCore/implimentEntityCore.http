@@ -1,0 +1,6 @@
+@implimentEntityCore_HostAddress = http://localhost:5193
+
+GET {{implimentEntityCore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
